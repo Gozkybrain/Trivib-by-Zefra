@@ -41,7 +41,7 @@ Key pillars of the project:
    - Players challenge each other with selected subjects.
    - AI generates 10 unique questions per player.
    - 10-second timer per question with instant feedback.
-   - Winner earns the pot minus a 10% fee.
+   - Winner earns the pot minus the fee.
 
 2. **Async 1v1 (Play & Wait)**
    - Player A starts the match, Player B plays later.
